@@ -1,0 +1,11 @@
+# Pinned so the committed model pickle unpickles with the same scikit-learn it was trained with.
+fastapi==0.162.5
+uvicorn[standard]==0.54.0
+pydantic==2.14.4
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+joblib==1.6.0
+shap==0.49.1
+openai==3.66.0
+python-dotenv==1.2.4

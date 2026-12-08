@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 import pandas as pd
 from ml.prediction import predict_car_price
@@ -9,6 +10,17 @@ app = FastAPI(
     title="Car Price Prediction API",
     description="API for predicting used car prices",
     version="1.0.0"
+)
+
+# The React client is served from another origin (Vercel), so the API allows
+# cross-origin calls. Tighten allow_origins to the deployed frontend URL if
+# the API is ever exposed beyond this project.
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 
@@ -42,7 +54,6 @@ class CarFeatures(BaseModel):
 
 
 
-
 @app.post("/predict")
 def predict(car: CarFeatures):
 
@@ -58,12 +69,17 @@ def predict(car: CarFeatures):
     # Generate SHAP explanation
     shap_explanation = explain_prediction(car_features)
 
-    # Generate LLM analysis
-    analysis = analyze_car_price(
-        car_features,
-        float(prediction),
-        shap_explanation
-    )
+    # Generate LLM analysis. The price and the SHAP explanation do not depend
+    # on it, so a missing key, rate limit or LLM outage leaves them intact.
+    try:
+        analysis = analyze_car_price(
+            car_features,
+            float(prediction),
+            shap_explanation
+        )
+    except Exception as exc:
+        print(f"LLM analysis unavailable: {exc}")
+        analysis = None
 
     return {
         "predicted_price": round(float(prediction), 2),
