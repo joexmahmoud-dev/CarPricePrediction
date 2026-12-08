@@ -16,15 +16,20 @@ A used-car price estimator: a FastAPI backend serving a trained regression model
 
 `models/car_price_model.pkl` is committed (about 14 MB). It is a scikit-learn pipeline: the column transformer from `ml/train.py` plus a `RandomForestRegressor`.
 
-It is trained on `data/processed/cleaned_cars.csv` with:
+It is a reduced-size retrain of the original project model, not a different model: same data, same preprocessing, same estimator, smaller forest so it can be committed and served on a 512 MB free instance.
+
+| | trees | min_samples_leaf | pickle | held-out R2 | MAPE |
+|---|---|---|---|---|---|
+| original | 200 | 2 | ~155 MB | 0.679 | — |
+| committed | 100 | 3 | 13.6 MB | 0.670 | 18% |
+
+Reproduce the committed model with:
 
 ```
 python -m ml.train
 ```
 
-That gives R2 ≈ 0.67 and MAPE ≈ 18% on a 20% held-out split (`random_state=4`).
-
-The notebook's full-size forest (`n_estimators=200`, `min_samples_leaf=2`) scores about the same but pickles to roughly 155 MB, over GitHub's 100 MB per-file limit and too large for a 512 MB free web instance. Retrain it locally with `python -m ml.train --trees 200 --min-samples-leaf 2` if you want the larger forest; nothing in `app/` needs to change, it loads whatever is at `models/car_price_model.pkl`.
+and the original with `python -m ml.train --trees 200 --min-samples-leaf 2`. The original pickles to roughly 155 MB, over GitHub's 100 MB per-file limit and too large for a 512 MB instance, which is why the smaller forest is the one in the repo. Nothing in `app/` needs to change either way: it loads whatever is at `models/car_price_model.pkl`.
 
 ## Configuration
 
