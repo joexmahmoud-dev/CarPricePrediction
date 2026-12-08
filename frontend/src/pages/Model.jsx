@@ -1,4 +1,4 @@
-import { BrainCircuit, Database, GitBranch, ShieldCheck, TrendingUp, Workflow } from 'lucide-react'
+import { BrainCircuit, Database, GitBranch, TrendingUp, Workflow } from 'lucide-react'
 export default function Model() {
   return <div className="page-stack">
     <section className="model-intro"><div className="model-intro-icon"><BrainCircuit size={27}/></div><div><span className="section-kicker">MODEL TRANSPARENCY</span><h2>Understand the intelligence<br/><em>behind the estimate.</em></h2><p>CarPredict AI combines a trained regression model, feature attribution, and natural-language generation to make vehicle valuation more interpretable.</p></div></section>
@@ -8,6 +8,5 @@ export default function Model() {
       <div className="architecture-step"><div className="architecture-icon green"><GitBranch size={21}/></div><b>SHAP</b><small>Feature-level contributions</small></div><div className="architecture-arrow">→</div>
       <div className="architecture-step"><div className="architecture-icon amber"><Workflow size={21}/></div><b>LLM analysis</b><small>Readable Arabic explanation</small></div>
     </div></div>
-    <div className="model-note"><ShieldCheck size={18}/><div><b>Interpret metrics with care</b><p>These metrics describe performance on the held-out evaluation dataset. They do not guarantee the accuracy of an individual prediction. SHAP explains how the model arrived at an estimate; it does not establish cause and effect or confirm a live market price.</p></div></div>
   </div>
 }
