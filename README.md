@@ -56,10 +56,10 @@ The Vite dev server proxies `/api` to the local backend, so no CORS setup is nee
 
 ## Deployment
 
-Backend on Render (free web service), frontend on Vercel.
+Backend on Modal, frontend on Vercel.
 
-- Render: build `pip install -r requirements.txt`, start `uvicorn app.main:app --host 0.0.0.0 --port $PORT`. Set `GROQ_API_KEY` in the service environment. `render.yaml` describes the same service.
-- Vercel: root directory `frontend`, framework Vite, and `VITE_API_BASE_URL` set to the Render service URL (for example `https://carpriceprediction-api.onrender.com`). `src/services/api.js` reads that variable.
+- Modal: `modal deploy modal_app.py` builds the image from `requirements.txt` and serves `app/main.py` at the `*.modal.run` URL it prints. The image carries the model, the SHAP background sample and the API code. `GROQ_API_KEY` is read from a Modal secret named `groq-api-key`; without that secret the API still returns prices and SHAP values and sends `analysis: null`.
+- Vercel: root directory `frontend`, framework Vite, and `VITE_API_BASE_URL` set to the Modal URL. `src/services/api.js` reads that variable.
 - The API enables CORS for any origin so the deployed frontend can call it.
 
-Free Render instances sleep after inactivity, so the first request after a quiet period can take up to a minute while the container starts and the model loads.
+Modal scales to zero after five idle minutes, so the first request after a quiet period waits a few seconds while the container starts and the model loads.
