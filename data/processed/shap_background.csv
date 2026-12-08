@@ -1,0 +1,101 @@
+company,model,year,mileage,color,location,Automatic,Air Conditioner,Remote Control,Power Steering,Unknown
+Hyundai,Elantra HD,2018,250000.0,Silver,Cairo,1,1,1,1,0
+Toyota,Corolla,2007,200000.0,Black,Cairo,1,0,0,0,0
+BMW,320,2007,330000.0,Black,El Salam City,1,1,1,1,0
+Chevrolet,Optra,2013,223000.0,Silver,Asyut,0,0,0,0,1
+Fiat,Uno,1994,250000.0,Blue,Cairo,0,0,0,0,1
+Daewoo,Lanos 2,2008,220000.0,Cyan,Cairo,0,1,1,0,0
+Hyundai,Elantra,2008,500000.0,Black,Al Shorouk,1,1,1,1,0
+Daewoo,Lanos,2007,166000.0,Dark red,Cairo,0,1,0,0,0
+Hyundai,Tucson,2019,70000.0,Black,El Mahalla,1,1,1,1,0
+Skoda,Octavia A8,2021,79000.0,Dark blue,El Mahalla,1,1,1,1,0
+Hyundai,Verna,2013,235000.0,Silver,Cairo,0,0,0,0,1
+Kia,Cerato,2016,200000.0,White,Kerdasa,1,0,0,0,0
+Jetour,X70,2021,71000.0,White,Heliopolis,1,1,1,1,0
+Renault,Austral,2025,8500.0,Silver,6 October,1,1,1,1,0
+Mitsubishi,Lancer EX Shark,2015,125000.0,Black,Sohag,0,0,0,0,1
+Jeep,Liberty,2006,285000.0,Black,Giza,1,1,0,1,0
+Mercedes,GLC,2021,94000.0,Black,Cairo,1,1,1,1,0
+Renault,Megane,2020,99400.0,White,Obour City,0,0,0,0,1
+Chevrolet,Cruze,2009,170000.0,Black,Tagamo3 - New Cairo,1,0,0,0,0
+Mitsubishi,Lancer Puma,2006,202000.0,Silver,Mohandessin,1,1,0,1,0
+Kia,Cerato,2016,250000.0,Blue,Giza,1,1,1,0,0
+Mercedes,E 200,1991,380000.0,White,Cairo,1,1,0,1,0
+Hyundai,Avante,2014,180000.0,Blue,Cairo,1,1,1,1,0
+Peugeot,504,1977,,Gold,Zefta,0,0,0,0,1
+Opel,Astra,2017,180000.0,Bronze,Al Shorouk,1,1,1,0,0
+Fiat,Tipo,2022,70000.0,White,Nasr city,1,1,1,1,0
+MG,6,2020,97000.0,Black,Nasr city,1,1,1,1,0
+Opel,Astra,2017,100000.0,Silver,Shobra,1,1,1,0,0
+Daewoo,Nubira 2,2005,170000.0,Green,El Haram,0,0,0,0,1
+Suzuki,S Presso,2021,115000.0,Silver,Nasr city,0,1,1,1,0
+Skoda,Foreman,1994,116000.0,Red,10th of Ramadan,0,0,1,0,0
+Mitsubishi,Lancer EX Shark,2015,98000.0,Red,Tagamo3 - New Cairo,1,0,0,0,0
+Hyundai,Accent RB,2012,250000.0,Silver,Nasr city,1,0,0,0,0
+Hyundai,Elantra MD,2013,160000.0,Silver,Hurghada,0,0,0,0,1
+Peugeot,307,2006,172000.0,Bronze,Shobra,1,1,1,1,0
+Mercedes,C 180,2019,28000.0,Silver,Tagamo3 - New Cairo,1,1,1,1,0
+Mercedes,C 200,2019,110000.0,Black,Nasr city,1,1,1,1,0
+Peugeot,301,2014,134000.0,Gold,Tagamo3 - New Cairo,0,0,0,0,1
+Mitsubishi,Lancer Puma,2006,300000.0,Black,Cairo,1,0,0,0,0
+Kia,Xceed,2022,60000.0,Blue,Cairo,1,1,1,1,0
+Chevrolet,Cruze,2016,100000.0,Dark green,Heliopolis,1,1,1,0,0
+Nissan,Sunny,2008,235000.0,Beige,6 October,0,1,0,1,0
+Hyundai,Verna,2018,116000.0,Dark red,Cairo,0,1,1,1,0
+Proton,Saga,2024,13500.0,Dark grey,Obour City,1,1,1,1,0
+BMW,318,2010,175000.0,Black,Gharbia,1,1,1,1,0
+Suzuki,Van,2014,,Dark red,Tagamo3 - New Cairo,0,0,0,0,1
+Hyundai,Tucson Turbo GDI,2021,36000.0,Petroleum,Heliopolis,0,0,0,0,1
+Renault,Megane,2022,80000.0,White,Hadayek October,1,1,1,1,0
+Mercedes,C 180,2009,170000.0,Silver,Pyramids Gardens,1,0,0,0,0
+Kia,Picanto,2012,100000.0,Red,Alexandria,1,1,1,1,0
+Volkswagen,Passat,2018,108000.0,Mocha,Hurghada,1,1,1,1,0
+Fiat,Tipo,2021,55600.0,Gray,Shibin el Kom,1,1,1,1,0
+Hyundai,Accent,2006,600000.0,Other,Ismailia,0,1,0,0,0
+Renault,Rainbow,2000,300000.0,Red,Mohandessin,0,1,1,0,0
+Chevrolet,Optra,2009,208000.0,Silver,Tanta,0,1,1,0,0
+Fiat,128,1988,50000.0,Silver,Giza,0,0,0,0,1
+Seat,Altea XL,2013,140000.0,Red,Zagazig,0,0,0,0,1
+Mercedes,S 320,1999,184000.0,White,Tagamo3 - New Cairo,1,1,1,1,0
+Renault,Logan,2011,110000.0,Dark red,Alexandria,0,1,1,1,0
+Mitsubishi,Mirage,2001,2500.0,White,Beni Suef,1,1,1,1,0
+Opel,Astra,2017,174400.0,Dark green,Nasr city,1,1,1,1,0
+Kia,Sportage,2017,129000.0,Bronze,Tagamo3 - New Cairo,1,1,1,1,0
+Daewoo,Nubira 2,1999,333300.0,Gold,Mohandessin,0,0,0,1,0
+Mitsubishi,Lancer Puma,2007,220000.0,Dark blue,Obour City,0,0,0,0,1
+Toyota,Corolla,2009,240000.0,Silver,6 October,1,0,0,0,0
+Fiat,Tipo,2020,114000.0,Silver,Alexandria,1,1,1,1,0
+Cupra,Formentor,2024,20000.0,Black,Cairo,1,1,1,1,0
+Mercedes,C 180,1995,230000.0,Dark blue,Alexandria,1,1,1,1,0
+Kia,Sportage,2013,270000.0,Dark grey,6 October,1,0,0,0,0
+Kia,Picanto,2011,230000.0,Black,Cairo,0,0,0,0,1
+Mercedes,E 250,2014,35000.0,Silver,Cairo,0,0,0,0,1
+Hyundai,Elantra AD,2018,116000.0,Mocha,6 October,0,0,0,0,1
+BMW,116,2012,143000.0,Red,Port Said,0,0,0,0,1
+Hyundai,IX 35,2013,155000.0,Silver,Faqous,0,0,0,0,1
+Kia,Cerato,2017,131000.0,Petroleum,Cairo,1,1,0,0,0
+Mahindra,Scorpio,2008,70000.0,Dark blue,Heliopolis,1,1,0,0,0
+Skoda,Octavia RS,2025,,Blue,,1,0,0,0,0
+Kia,Cerato,2010,163000.0,White,Damietta,1,1,1,0,0
+Hyundai,Elantra,2007,120000.0,Silver,Cairo,0,0,0,0,1
+Toyota,Corolla,2019,87000.0,White,Nasr city,1,1,1,1,0
+Mitsubishi,Lancer Crystala,2000,500000.0,Silver,Obour City,0,0,0,0,1
+Toyota,Yaris,2008,270000.0,Dark blue,Cairo,0,0,0,1,0
+Hyundai,Excel,1997,260000.0,Red,Heliopolis,0,0,0,0,1
+Renault,Sandero,2014,125000.0,Red,Sohag,0,0,0,0,1
+Kia,Cerato,2014,150000.0,White,6 October,1,1,1,0,0
+Toyota,Corolla,2025,11.0,White,Nasr city,1,1,1,1,0
+Speranza,A516,2007,191000.0,Beige,Sheraton,0,0,1,1,0
+Daewoo,Lanos,1999,160000.0,White,Sharqia,0,0,0,0,1
+Toyota,Yaris,2007,196000.0,Gray,El Haram,1,0,0,0,0
+Peugeot,301,2016,250000.0,Cyan,Cairo,1,1,1,1,0
+BMW,X2,2025,,White,,1,1,1,1,0
+Haval,H6,2022,45000.0,White,Qena,1,1,1,1,0
+Citroën,C4X,2023,96000.0,White,6 October,1,1,1,1,0
+Fiat,Grand Punto,2017,110000.0,White,Nasr city,1,1,1,1,0
+Proton,Persona,2009,75000.0,Black,Alexandria,0,0,0,0,1
+Chevrolet,Optra,2010,197000.0,Black,Giza,1,1,0,0,0
+Fiat,Tipo,2021,200000.0,Dark blue,Pyramids Gardens,0,1,1,1,0
+Honda,CRV,2023,7500.0,Gray,Nasr city,1,0,0,0,0
+Chery,Tiggo 4,2017,232700.0,Silver,Cairo,0,0,0,0,1
+Mercedes,GLA 200,2021,8000.0,Red,Tagamo3 - New Cairo,0,0,0,0,1
