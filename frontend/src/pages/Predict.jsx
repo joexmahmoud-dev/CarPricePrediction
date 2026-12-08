@@ -58,7 +58,7 @@ export default function Predict() {
       <div className="form-section-title feature-title"><span>02</span> Features & equipment <small>Choose what is available in the vehicle.</small></div>
       <div className="switch-grid">{switches.map((key) => <div className="switch-row" key={key}><div><strong>{key === 'Unknown' ? 'Unknown feature' : key}</strong><small>{key === 'Unknown' ? 'Use 1 only when this flag applies' : 'Is this feature available?'}</small></div><button type="button" role="switch" aria-checked={form[key] === 1} className={`toggle ${form[key] ? 'on' : ''}`} onClick={() => update(key, form[key] ? 0 : 1)}><span/></button></div>)}</div>
       {error && <div className="error-banner"><Info size={17}/><span>{error}</span></div>}
-      <div className="form-footer"><div className="privacy-note"><Info size={15}/> Your details are sent to your local prediction API.</div><button className="primary-button submit-button" type="submit" disabled={loading}>{loading ? <><LoaderCircle className="spin" size={17}/> Analyzing vehicle...</> : <>Generate estimate <ArrowRight size={17}/></>}</button></div>
+      <div className="form-footer"><div className="privacy-note"><Info size={15}/> Your details are sent to the prediction API.</div><button className="primary-button submit-button" type="submit" disabled={loading}>{loading ? <><LoaderCircle className="spin" size={17}/> Analyzing vehicle...</> : <>Generate estimate <ArrowRight size={17}/></>}</button></div>
     </form>
     <aside className="predict-aside">
       <div className="aside-visual"><div className="visual-orbit"/><CarFront size={94} strokeWidth={1}/><div className="visual-tag"><Sparkles size={13}/> AI VALUATION</div></div>

@@ -47,7 +47,7 @@ export default function Layout() {
       <div className="sidebar-bottom">
         <div className="engine-card">
           <div className="engine-icon"><Activity size={16}/></div>
-          <div><strong>Prediction engine</strong><small><i className="status-dot"/> API connection is local</small></div>
+          <div><strong>Prediction engine</strong><small><i className="status-dot"/> Live API connected</small></div>
         </div>
         <div className="profile">
           <div className="avatar">CP</div><div className="profile-copy"><strong>Workspace owner</strong><small>Local environment</small></div>
@@ -62,7 +62,7 @@ export default function Layout() {
           <button className="icon-button mobile-menu" onClick={() => setMobileOpen(true)} aria-label="Open menu"><Menu size={20}/></button>
           <div><div className="breadcrumb">WORKSPACE <span>/</span> <b>{title[0].toUpperCase()}</b></div><h1>{title[0]}</h1></div>
         </div>
-        <div className="topbar-right"><div className="api-pill"><i className="status-dot"/> LOCAL API</div><div className="top-avatar">CP</div></div>
+        <div className="topbar-right"><div className="api-pill"><i className="status-dot"/> LIVE API</div><div className="top-avatar">CP</div></div>
       </header>
       <section className="page-content"><div className="page-subtitle">{title[1]}</div><Outlet /></section>
       <footer className="footer"><span>CARPREDICT AI</span><span>Built for smarter vehicle decisions <b>·</b> EGP</span></footer>
