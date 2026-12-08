@@ -34,10 +34,17 @@ image = (
 )
 
 
+# Sized for the free credits: no warm pool, one container idles for 60s after
+# the last request and then shuts down, at most two containers ever run at
+# once. Measured on this image: ~2.5s to import the app and load the model,
+# ~460 MiB peak RSS (hence 1 GiB), and well under a second per /predict.
 @app.function(
     image=image,
     secrets=[modal.Secret.from_name("groq-api-key")],
-    scaledown_window=300,
+    cpu=0.5,
+    memory=1024,
+    scaledown_window=60,
+    max_containers=2,
     timeout=300,
 )
 @modal.concurrent(max_inputs=100)
